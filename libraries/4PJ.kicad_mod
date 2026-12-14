@@ -1,0 +1,177 @@
+(footprint "4PJ"
+	(version 20260206)
+	(generator "pcbnew")
+	(generator_version "10.0")
+	(layer "F.Cu")
+	(property "Reference" "REF**"
+		(at -0.13 4.15 180)
+		(unlocked yes)
+		(layer "F.SilkS")
+		(uuid "b1257452-f1a1-485d-baa6-fe5f99eba399")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Value" "Conn_01x04"
+		(at 5.4 4.3 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(uuid "d4fa048b-78f8-4bc7-b627-bff8986479f1")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "6db69ef3-7a26-48c9-8b55-344d4e2bd5a7")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Description" "Generic connector, single row, 01x04, script generated (kicad-library-utils/schlib/autogen/connector/)"
+		(at 0 0 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "a480d3ce-689e-4faa-a0eb-fcaf93eed667")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property ki_fp_filters "Connector*:*_1x??_*")
+	(sheetname "/ADC/")
+	(sheetfile "04_ADC.kicad_sch")
+	(attr smd)
+	(duplicate_pad_numbers_are_jumpers no)
+	(fp_line
+		(start -2.31 -3.6)
+		(end 13.8 -3.6)
+		(stroke
+			(width 0.1)
+			(type default)
+		)
+		(layer "F.SilkS")
+		(uuid "e2748c97-7a3b-4f72-bf01-7d4dfa05736b")
+	)
+	(fp_line
+		(start -2.31 3.3)
+		(end -2.31 -3.6)
+		(stroke
+			(width 0.1)
+			(type default)
+		)
+		(layer "F.SilkS")
+		(uuid "c8c3b126-16df-4b05-af78-53b357cfd80e")
+	)
+	(fp_line
+		(start 13.8 -3.6)
+		(end 13.8 3.3)
+		(stroke
+			(width 0.1)
+			(type default)
+		)
+		(layer "F.SilkS")
+		(uuid "4d003186-3e83-4810-8cbc-7b4f47ce2339")
+	)
+	(fp_line
+		(start 13.8 3.3)
+		(end -2.31 3.3)
+		(stroke
+			(width 0.1)
+			(type default)
+		)
+		(layer "F.SilkS")
+		(uuid "862d6214-974b-4428-8604-d145c476b848")
+	)
+	(fp_text user "${REFERENCE}"
+		(at 5.4 5.8 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(uuid "6d07bfd2-fdd1-4754-a553-7bc744774de8")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(pad "1" thru_hole roundrect
+		(at 0 0)
+		(size 2.54 2.54)
+		(drill 1.3)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(roundrect_rratio 0.15)
+		(uuid "6c481382-0474-4b0a-8307-d499207199db")
+	)
+	(pad "2" thru_hole circle
+		(at 3.81 0)
+		(size 2.54 2.54)
+		(drill 1.3)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "1c58ef7f-a3d4-44a0-98bb-67e00f9844fc")
+	)
+	(pad "3" thru_hole circle
+		(at 7.62 0)
+		(size 2.54 2.54)
+		(drill 1.3)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "07d5e06b-4ef7-4e30-919d-bb8820b5c011")
+	)
+	(pad "4" thru_hole circle
+		(at 11.43 0)
+		(size 2.54 2.54)
+		(drill 1.3)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "608a4fba-df7d-42c8-ab22-1cc011c94204")
+	)
+	(zone
+		(layer "F.SilkS")
+		(uuid "85faaf3c-33df-47b3-b192-23a60c339a9b")
+		(hatch edge 0.5)
+		(connect_pads
+			(clearance 0)
+		)
+		(min_thickness 0.25)
+		(keepout
+			(tracks allowed)
+			(vias allowed)
+			(pads not_allowed)
+			(copperpour allowed)
+			(footprints not_allowed)
+		)
+		(placement
+			(enabled no)
+			(sheetname "")
+		)
+		(fill
+			(thermal_gap 0.5)
+			(thermal_bridge_width 0.5)
+			(island_removal_mode 0)
+		)
+		(polygon
+			(pts
+				(xy 315.13 202) (xy 331.24 202) (xy 331.24 208.9) (xy 315.13 208.9)
+			)
+		)
+	)
+	(embedded_fonts no)
+)

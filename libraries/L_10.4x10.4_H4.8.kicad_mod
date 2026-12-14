@@ -1,0 +1,278 @@
+(footprint "L_10.4x10.4_H4.8"
+	(version 20260206)
+	(generator "pcbnew")
+	(generator_version "10.0")
+	(layer "F.Cu")
+	(descr "Choke, SMD, 10.4x10.4mm 4.8mm height")
+	(tags "Choke SMD")
+	(property "Reference" "REF**"
+		(at 5.97 -3.08 90)
+		(layer "F.SilkS")
+		(uuid "ba8c53b2-d92a-4a35-be3c-0aa73dcfaeff")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Value" "10uH"
+		(at -2.875 8.275 0)
+		(layer "F.Fab")
+		(uuid "ecf1b438-5baf-4d3b-989d-47568fd26778")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "8af21ff3-6cbe-4eaf-a66d-3fc22e89fc42")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Description" "Inductor"
+		(at 0 0 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "fe9c1fea-4247-449e-9e87-bac323a65445")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property ki_fp_filters "Choke_* *Coil* Inductor_* L_*")
+	(sheetname "/Power/")
+	(sheetfile "01_power.kicad_sch")
+	(attr smd)
+	(duplicate_pad_numbers_are_jumpers no)
+	(fp_line
+		(start -5.3 -5.3)
+		(end 5.3 -5.3)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "f1b15ef0-6726-4520-abf0-1492cf26b358")
+	)
+	(fp_line
+		(start -5.3 -2.1)
+		(end -5.3 -5.3)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "4e9367a6-805c-4328-9e56-f459f5fc2807")
+	)
+	(fp_line
+		(start -5.3 5.3)
+		(end -5.3 2.1)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "858dd06b-318a-483f-8a90-d7b5bb9021a2")
+	)
+	(fp_line
+		(start 5.3 -5.3)
+		(end 5.3 -2.1)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "d5985102-f3bc-4291-840d-5b292cfc3d52")
+	)
+	(fp_line
+		(start 5.3 2.1)
+		(end 5.3 5.3)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "133a760e-30d3-4b78-996b-170f020cfe6e")
+	)
+	(fp_line
+		(start 5.3 5.3)
+		(end -5.3 5.3)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "00c4dd5f-f068-45f1-a3db-f9cf356138d4")
+	)
+	(fp_line
+		(start -5.75 -5.45)
+		(end -5.75 5.45)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "d72bde2c-3199-4712-a2f2-cc51d953884a")
+	)
+	(fp_line
+		(start -5.75 5.45)
+		(end 5.75 5.45)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "4cfc30df-7e41-49d4-af5a-923b0bf2cd23")
+	)
+	(fp_line
+		(start 5.75 -5.45)
+		(end -5.75 -5.45)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "fcc43d86-1789-4fa1-84f4-0626d60b05b1")
+	)
+	(fp_line
+		(start 5.75 5.45)
+		(end 5.75 -5.45)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "56e1b453-566c-4bc4-a83d-e70acee957e5")
+	)
+	(fp_line
+		(start -5.2 -5.2)
+		(end -5.2 -2.1)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "2e87445d-f475-4826-a06f-0304bba07ae0")
+	)
+	(fp_line
+		(start -5.2 -5.2)
+		(end 5.2 -5.2)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "92dc5120-f1f3-4a35-83e0-fb93291b1dc2")
+	)
+	(fp_line
+		(start -5.2 5.2)
+		(end -5.2 2.1)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "26e7a894-cb48-4c49-ab6b-0ea65bc452ef")
+	)
+	(fp_line
+		(start -5.2 5.2)
+		(end 5.2 5.2)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "fabc3047-7e1d-4d8b-aea0-e42a17cd1071")
+	)
+	(fp_line
+		(start 5.2 -5.2)
+		(end 5.2 -2.1)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "a6da5259-4c08-4f37-8d3b-1b7a1b062554")
+	)
+	(fp_line
+		(start 5.2 5.2)
+		(end 5.2 2.1)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "96ef331b-e109-46b7-a835-257ae6911ffa")
+	)
+	(fp_arc
+		(start -3.17 -3.17)
+		(mid 0 -4.483057)
+		(end 3.17 -3.17)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "1ea2726e-42a0-4196-8aff-5106759bc2a8")
+	)
+	(fp_arc
+		(start 3.17 3.17)
+		(mid 0 4.483057)
+		(end -3.17 3.17)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "fe266b88-f2e2-4864-86e4-95c52c9d292d")
+	)
+	(fp_text user "${REFERENCE}"
+		(at 0 0 0)
+		(layer "F.Fab")
+		(uuid "20e9f9dd-f2c0-452d-97a4-8a42e2e630eb")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(pad "1" smd rect
+		(at -4.15 0)
+		(size 2.7 3.6)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "93aedce0-04db-4513-a0ab-79840d5786ca")
+	)
+	(pad "2" smd rect
+		(at 4.15 0)
+		(size 2.7 3.6)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "4d714aae-0e90-4295-af5c-457b1d373615")
+	)
+	(embedded_fonts no)
+	(model "${KICAD10_3DMODEL_DIR}/Inductor_SMD.3dshapes/L_10.4x10.4_H4.8.step"
+		(offset
+			(xyz 0 0 0)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz 0 0 0)
+		)
+	)
+)
